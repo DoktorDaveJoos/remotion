@@ -1,0 +1,29 @@
+{
+  "name": "social-videos",
+  "version": "1.0.0",
+  "description": "Programmatic social media videos for David Joos using Remotion",
+  "scripts": {
+    "start": "npx remotion studio",
+    "build": "npx remotion render",
+    "render:raw-demo": "npx remotion render RawDemo out/raw-demo.mp4",
+    "render:code-snippet": "npx remotion render CodeSnippet out/code-snippet.mp4",
+    "render:all": "npm run render:raw-demo && npm run render:code-snippet"
+  },
+  "keywords": [
+    "remotion",
+    "video",
+    "social-media"
+  ],
+  "author": "David Joos",
+  "license": "MIT",
+  "dependencies": {
+    "@remotion/bundler": "^4.0.416",
+    "@remotion/cli": "^4.0.416",
+    "@types/react": "^19.2.10",
+    "@types/react-dom": "^19.2.3",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "remotion": "^4.0.416",
+    "typescript": "^5.9.3"
+  }
+}
